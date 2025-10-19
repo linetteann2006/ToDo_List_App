@@ -1,70 +1,61 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f3f4f6;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+    background-color: #f4f4f4;
 }
 
 .container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
     background: white;
-    padding: 20px 30px;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    width: 300px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+h1 {
     text-align: center;
 }
 
-label {
-    display: block;
-    margin-top: 10px;
-    font-weight: bold;
+form {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
 }
 
-input {
-    width: 100%;
-    padding: 8px;
-    margin-top: 5px;
-    box-sizing: border-box;
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
 }
 
 button {
-    margin-top: 15px;
-    padding: 10px;
-    width: 100%;
-    background-color: #007bff;
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #4CAF50;
     color: white;
     border: none;
-    border-radius: 4px;
     cursor: pointer;
+    margin-left: 10px;
 }
 
 button:hover {
-    background-color: #0056b3;
+    background-color: #45a049;
 }
 
-.result {
-    margin-top: 20px;
-    padding: 15px;
-    border-radius: 5px;
-    color: white;
+ul {
+    list-style: none;
+    padding: 0;
 }
 
-/* 🎨 Colors based on category */
-.result.underweight {
-    background-color: #1e90ff;  /* Blue */
+li {
+    background: #eee;
+    padding: 10px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
 }
 
-.result.normal {
-    background-color: #28a745;  /* Green */
-}
-
-.result.overweight {
-    background-color: #ffc107;  /* Yellow */
-    color: black;
-}
-
-.result.obese {
-    background-color: #dc3545;  /* Red */
+a {
+    text-decoration: none;
+    color: red;
 }
